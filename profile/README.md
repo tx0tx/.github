@@ -41,6 +41,14 @@ jobs:
 
 These are reusable workflows for Go, Node and Rust that cover tests, lint, releases, SBOMs, vulnerability scans and attestations. You stay on `@v2`, get every fix, and never bump a hash again.
 
+### [template-go](https://github.com/tx0tx/template-go): a Go repo that passes CI on day one
+
+Choose **Use this template**, run `make init`, and you start with strict golangci-lint, race tests behind a 90% coverage gate, govulncheck, release-please and the shared workflows above. The project layout and the rules agents follow are written down in `AGENTS.md`.
+
+```sh
+make init NAME=my-service && make ci
+```
+
 ### [styles](https://github.com/tx0tx/styles): a design system your agent actually reads
 
 It ships React components and tokens with an MCP server, so Claude, Cursor and friends look up the real props instead of making them up.
